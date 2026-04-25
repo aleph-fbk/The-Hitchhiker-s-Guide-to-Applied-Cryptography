@@ -19,7 +19,7 @@ or confidential computing (\Cref{sec:cryptographic_modules:tee}) --- and data an
 \begin{figure}[t!]
 	\begin{center}
 		\includegraphics[width=0.5\linewidth]{resources/img/cia.jpg}
-		\caption{Given the importance of confidentiality, integrity, and ¸availability in information security, these three security properties are often grouped together and referred to as the \textbf{CIA triad} – where ``CIA'' is simply the acronym obtained from their initials.}
+		\caption{Given the importance of confidentiality, integrity, and availability in information security, these three security properties are often grouped together and referred to as the \textbf{CIA triad} – where ``CIA'' is simply the acronym obtained from their initials.}
 		\label{figure:cia}
 	\end{center}
 \end{figure}
@@ -73,8 +73,10 @@ Usually, a quite complex system of technical and legal assurances is required to
 
 \readBlock{Relevance of forward secrecy}{Michael Horowitz's post ``Perfect Forward Secrecy can block the NSA from secure web pages, but no one uses it'' --- available at the link \url{https://www.computerworld.com/article/2473792/perfect-forward-secrecy-can-block-the-nsa-from-secure-web-pages--but-no-one-uses-it.html} --- and Parker Higgins's post ``Pushing for Perfect Forward Secrecy, an Important Web Privacy Protection'' --- available at the link \url{https://www.eff.org/deeplinks/2013/08/pushing-perfect-forward-secrecy-important-web-privacy-protection} --- further discuss the relevance of forward secrecy to avoid mass surveillance.}
 
-\paragraph*{Backward Secrecy.} The compromise of a long-term asymmetric private key or session key --- where the compromise happened in the past --- does not compromise current or future session keys (and, consequently, the confidentiality of ciphertexts created in the future). In other words, backward secrecy implies that key establishment protocols can \textit{self-heal} after the violation of a long-term asymmetric private key or session key. Backward secrecy is also called \textit{future secrecy}.
+\paragraph*{Backward Secrecy.} The compromise of a long-term asymmetric private key or session key --- where the compromise happened in the past --- does not compromise current or future session keys (and, consequently, the confidentiality of ciphertexts created in the future). In other words, backward secrecy implies that key establishment protocols can \textit{self-heal} after the violation of a long-term asymmetric private key or session key. Backward secrecy is also called \textit{future secrecy} or \textit{post-compromise security}.
 
 \remarkBlock{Security properties and \glspl{kga}}{Although \glspl{kga} are typically trusted to manage keys on behalf of other parties, the presence of \glspl{kga} --- according to how \glspl{kga} are actually used --- may invalidate some security properties like authenticity and non-repudiation.}
 
-\paragraph*{Unlinkability.} Given two or more events occurring within a system --- where an event may be the transmission of a single message, an entire transaction, or any other action of interest --- an attacker that observes the events cannot determine whether these are related \cite{hutchison_linking_2013}. In the context of cryptographic protocols, unlinkability is also defined as ``for two observed values, the adversary cannot distinguish between a protocol execution in which they belong to the same user and a protocol execution in which they belong to two different users'' \cite{bhargavan_verifpal_2020}.
+\paragraph*{Unlinkability.} Given two or more events occurring within a system --- where an event may be the transmission of a single message, an entire transaction, or any other action of interest --- an attacker that observes the events cannot determine whether these are related \cite{hutchison_linking_2013}.
+
+\readBlock{Security properties for cryptographic protocols}{Security properties may be interpreted or detailed differently depending on the specific context. See \Cref{sec:security_of_cryptographic_protocols:security} for security properties related to cryptographic protocols (e.g., freshness, equivalence, aliveness, agreement).}

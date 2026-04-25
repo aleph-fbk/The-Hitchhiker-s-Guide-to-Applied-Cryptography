@@ -8,6 +8,45 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ---
 
 
+
+## [0.1.2] - 2026-03-25
+
+### Added
+- On Section 2 - Mathematical Underpinnings:
+    - added a suggested reading in Section 2.5.
+- On Section 5 - Hash Functions:
+    - Warning block for collisions via ambiguous concatenation.
+- On Section 6 - Symmetric Cryptography:
+    - added a footnote on associated data.
+- On Section 19 - Secure Design of Protocols:
+    - Type flaw attacks.
+    - Masquerading attacks.
+    - Set of security properties for symbolic model analysis.
+
+### Fixed
+- On Section 1 - Basics of Cryptography:
+    - The description of the relationship between semantic security and perfect secrecy was mistaken (their definitions were swapped).
+- On Section 2 - Mathematical Underpinnings:
+    - Curve25519/Ed25519 modulus fixed from `2^256 - 19` to `2^255 - 19`.
+    - corrected mistaken statement that 2 and 4 are not generators of Z_5.
+- On Section 6 - Symmetric Cryptography:
+    - updated that FF3-1 was removed from NIST SP 800-38Gr1 2pd (now only FF1 remains).
+- On Section 16 - Security in Cryptography:
+    - updated the citation for white-box cryptography
+
+### Changed
+- Refined the definition of ephemeral keys in Section 1.
+- Refined some security properties on Section 4.
+- Refined the introduction of Section 19.
+- Refined the definition of elliptic curves on Section 2.
+- Refined warning 15.2 in Section 15.
+- Various minor refinements (see the related commit).
+
+### Removed
+- No removals
+
+
+
 ## [0.1.1] - 2026-03-13
 
 ### Added

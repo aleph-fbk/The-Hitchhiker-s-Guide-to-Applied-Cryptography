@@ -91,7 +91,11 @@ In order to design secure cryptographic protocols, one should first have an idea
 	
 	\item \textbf{passive eavesdropping attacks}: the attacker listens to communications without altering them to read unencrypted data or perform traffic analysis (e.g., to identify patterns in timing, frequency, or length of messages);
 	
-	\item \textbf{\gls{mitm} attacks}: standing between two (or more) communicating parties, the attacker exploits poor authenticity to impersonate one or both parties by intercepting and possibly altering exchanged messages. Intuitively, the legitimate parties are usually not aware of the \gls{mitm} attacker;
+	\item \textbf{masquerading attacks} (also called \textit{impersonation attack}): the attacker impersonates a legitimate party when communicating to another party;
+	
+	\item \textbf{\gls{mitm} attacks}: standing between two (or more) communicating parties, the attacker impersonates one or both parties by intercepting and possibly altering exchanged messages. Intuitively, the legitimate parties are not aware of the \gls{mitm} attacker. The \gls{mitm} attack implies one or more masquerading attacks;
+	
+	\item \textbf{type flaw attacks}: the attacker tricks a principal into interpreting one or more fields of a message as one or more different fields. Type flaw attacks happen when information about the syntax or the semantics of a message is missing or assumed. The underlying intuition is that network messages are, essentially, sequence of bits, which may be decomposed into sub-strings and mapped to fields differently depending on what message is expected \cite{heather_how_2000,meseguer_formal_2008};
 	
 	\item \textbf{downgrade attacks}: the attacker forces parties engaging in a cryptographic protocol to fall back to outdated or less secure protocol versions and cipher suites, often by interfering during the negotiation or handshake phase\footnote{A handshake in a cryptographic protocol is the initial exchange of messages between two (or more) parties whose goals are usually to authenticate one another, negotiate protocol parameters, and establish fresh secrets.};
 	

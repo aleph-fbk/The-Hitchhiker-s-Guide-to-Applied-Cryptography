@@ -17,6 +17,8 @@ A \gls{chf} --- which, in a broader sense, can be seen as a cryptographic algori
 
 \curiosityBlock{What is the difference between SHA-3 and Keccak?}{SHA-3 is sometimes called \textbf{Keccak}. However, Keccak is the name of a family of \glspl{chf} created by Guido Bertoni, Joan Daemen, Michaël Peeters and Gilles Van Assche which was submitted to the SHA-3 competition of \gls{nist} in 2007. Conversely, SHA-3 --- besides the name of the competition --- is the name of the Keccak variants standardized by \gls{nist} \cite{nist_sha3_2015}. In other words, Keccak indicates the whole family of \glspl{chf}, while SHA-3 indicates a selected subset of Keccak's \glspl{chf}.}
 
+\warningBlock{Collisions via ambiguous concatenation}{When \glspl{chf} are applied to a concatenation of inputs without a proper delimiter, different inputs can produce identical concatenations, resulting in the same digest. For instance, \texttt{Hash("ab" + "cd")} and \texttt{Hash("a" + "bcd")} both produce \texttt{Hash("abcd")}, meaning two semantically different inputs yield the exact same hash. Attackers may exploit ambiguous concatenation for a variety of objectives, depending on how and where \glspl{chf} are employed. For instance, the TSShock attack managed to retrieve private keys from threshold \gls{ecdsa} (\Cref{sec:digital_signatures:ciphers:ecdsa}) implementations by exploiting ambiguous concatenation in \glspl{chf}.\footnote{TSSHOCK: New Key Extraction Attacks on Threshold Signature Scheme (TSS) (\url{https://verichains.io/tsshock/})} The standard mitigation is to enforce explicit separation by using unambiguous delimiters between each input string or length prefixes.}
+
 \begin{table}[!b]
 	\centering
 	\small

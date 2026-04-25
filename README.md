@@ -9,7 +9,7 @@ This repository contains *The Hitchhiker's Guide to Applied Cryptography*, a gui
 The guidebook – available as a PDF (see below) – provides an **intentionally concise and straight-to-the-point overview of relevant and current concepts in applied cryptography**. In other words, the guidebook is a **starting point** for curious practitioners of cryptography looking for working knowledge – without delving too far into its theoretical foundations.
 
 > [!NOTE]
-> 📄 [Download here the PDF (v0.1.1)](https://github.com/aleph-fbk/The-Hitchhiker-s-Guide-to-Applied-Cryptography/releases/download/0.1.1/the_hitchhiker_s_guide_to_applied_cryptography_v0.1.1.pdf)
+> 📄 [Download here the PDF (v0.1.2)](https://github.com/aleph-fbk/The-Hitchhiker-s-Guide-to-Applied-Cryptography/releases/download/0.1.2/the_hitchhiker_s_guide_to_applied_cryptography_v0.1.2.pdf)
 
 ## Table of Contents
 - [How This Guidebook is Structured](#how-this-guidebook-is-structured)
