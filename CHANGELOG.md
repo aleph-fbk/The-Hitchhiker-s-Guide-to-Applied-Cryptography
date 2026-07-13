@@ -9,6 +9,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+## [0.1.3] - 2026-07-13
+
+### Added
+- On Section 16 - Security in Cryptography:
+    - Lunchtime attack with suitable reference.
+    - INT security goal with INT-CTXT and INT-PTXT.
+    
+### Fixed
+- No fixes
+
+### Changed
+- Moved modes of operations from Section 1 to the dedicated newly created Appendix C.
+- Refined description of OAEP maximum message length in Section 7.
+- Refined description of attestation feature of TEEs in Section 12.
+
+### Removed
+- No removals
+
+
+
 ## [0.1.2] - 2026-03-25
 
 ### Added
