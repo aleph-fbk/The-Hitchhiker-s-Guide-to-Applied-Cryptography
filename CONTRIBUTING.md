@@ -46,14 +46,19 @@ If a topic is missing and fits the scope of *applied* cryptography, feel free to
 
 To maintain coherence across the guidebook, note that:
 
-- notes should remain **concise**, **self-contained**, and **pragmatic**;
-- deep theoretical proofs or extensive mathematical derivations should be avoided;
-- internal algorithm details should be included only when strictly necessary;
-- cross-references to related notes should use the `§` notation;
+- notes shall remain **concise**, **self-contained**, and **pragmatic**;
+- deep theoretical proofs or extensive mathematical derivations shall be avoided;
+- internal algorithm details shall be included only when strictly necessary;
+- cross-references to related notes shall use the `§` notation;
 - external references must be credible and appropriately cited;
-- new concepts should be introduced using **bold text**;
+- new concepts shall be introduced using **bold text**;
 - complex formalisms may be simplified, but any simplifications must be clearly highlighted.
-
+- use colored boxes when appropriate:
+  - `\exampleBlock` for examples or real-world analogies;
+  - `\readBlock` for suggested readings on the topic at hand;
+  - `\warningBlock` for information on possible dangers or common mistakes; 
+  - `\curiosityBlock` for trivia or factlets;
+  - `\remarkBlock` for any further remark not suitable for other boxes.
 ---
 
 ## Attribution
